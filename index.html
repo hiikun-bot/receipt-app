@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>レシート帳</title>
+  <meta name="description" content="レシートを撮って、その場で袋を分けるアプリ（試し撮り版）">
+  <meta name="theme-color" content="#3ECFCA">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- iPhone のホーム画面に置いたとき、アプリのように全画面で開くための指定 -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="レシート帳">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main id="app"><div class="boot">読み込み中…</div></main>
+  <nav id="menu" class="menu" aria-label="メニュー" hidden>
+    <a href="#/home" data-menu="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>撮る</a>
+    <a href="#/manage" data-menu="manage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16M4 14.5h16M10 10v9"/></svg>管理<span class="menu-n" hidden></span></a>
+  </nav>
+  <noscript><p style="padding:24px">このアプリは、JavaScript を使います。ブラウザの設定で有効にしてください。</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
